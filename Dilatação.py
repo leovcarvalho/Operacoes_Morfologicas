@@ -22,10 +22,6 @@ img_dila = cv2.dilate(img_bin, kernel, iterations=2)
 
 cv2.imshow("Segunda dilatação", img_dila)
 
-img_dila = cv2.dilate(img_bin, kernel, iterations=3)
-
-cv2.imshow("Teceira dilatação", img_dila)
-
 img_dila = cv2.dilate(img_bin, kernel, iterations=12)
 
 cv2.imshow("Decima Segunda dilatação", img_dila)

@@ -22,10 +22,6 @@ img_dila = cv2.morphologyEx(img_bin, cv2.MORPH_OPEN, kernel, iterations=2)
 
 cv2.imshow("Segunda abertura", img_dila)
 
-img_dila = cv2.morphologyEx(img_bin, cv2.MORPH_OPEN, kernel, iterations=3)
-
-cv2.imshow("Teceira abertura", img_dila)
-
 img_dila = cv2.morphologyEx(img_bin, cv2.MORPH_OPEN, kernel, iterations=12)
 
 cv2.imshow("Decima Segunda abertura", img_dila)

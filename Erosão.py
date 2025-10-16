@@ -22,10 +22,6 @@ img_eros = cv2.erode(img_bin, kernel, iterations=2)
 
 cv2.imshow("Segunda erosão", img_eros)
 
-img_eros = cv2.erode(img_bin, kernel, iterations=3)
-
-cv2.imshow("Teceira erosão", img_eros)
-
 img_eros = cv2.erode(img_bin, kernel, iterations=12)
 
 cv2.imshow("Decima Segunda erosão", img_eros)

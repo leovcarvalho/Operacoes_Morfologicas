@@ -22,10 +22,6 @@ img_dila = cv2.morphologyEx(img_bin, cv2.MORPH_CLOSE, kernel, iterations=2)
 
 cv2.imshow("Segunda fechamento", img_dila)
 
-img_dila = cv2.morphologyEx(img_bin, cv2.MORPH_CLOSE, kernel, iterations=3)
-
-cv2.imshow("Teceira fechamento", img_dila)
-
 img_dila = cv2.morphologyEx(img_bin, cv2.MORPH_CLOSE, kernel, iterations=12)
 
 cv2.imshow("Decima Segunda fechamento", img_dila)
